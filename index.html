@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>BassLock — four-bar bass lock desk</title>
+<meta name="description" content="Four-bar bass lock desk. Live FluidR3 upright bass, drums and piano that lock to your 4-chord progression. Seamless WAV + MIDI export."/>
+<link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+<main>
+<p class="eyebrow">WorkinWithAI · live chairs</p>
+<h1>BassLock</h1>
+<p class="lead">Four-bar bass lock desk. Producers get stuck making the bass lock with the drums and chords so the groove finishes. BassLock seats a locking upright bass pattern + drum pocket + light piano stabs on your 4-chord loop (or preset), plays it locked to the audio clock, and exports a seamless 48 kHz 24-bit WAV plus one MIDI track per chair. First downbeat at sample 0. No oscillators. Audio never leaves the tab.</p>
+<p class="status" id="status">Seating chairs…</p>
+<p class="eyebrow">Groove</p>
+<div class="row" id="grooves"></div>
+<p class="eyebrow">Progression (4 chords, repeats)</p>
+<div class="row" id="chords"></div>
+<label>BPM <input type="number" id="bpm" min="60" max="180" value="92" /></label>
+<label>Key <select id="key"><option>A minor</option><option>C major</option><option>D minor</option><option>E minor</option><option>G major</option></select></label>
+<div class="row">
+<label><input type="checkbox" id="muteBass" /> Mute bass</label>
+<label><input type="checkbox" id="muteDrums" /> Mute drums</label>
+<label><input type="checkbox" id="mutePiano" /> Mute piano</label>
+</div>
+<p class="eyebrow">Form · 4 bars looping</p>
+<div class="bars" id="bars"></div>
+<h2>Punch list</h2>
+<pre id="punch"></pre>
+<p class="note">On iOS the silent switch mutes Web Audio. Tap to start audio. Hardware MIDI keyboard supported for live bass notes.</p>
+</main>
+<div class="dock">
+<button id="play">Play</button>
+<button class="ghost" id="stop">Stop</button>
+<button id="exportWav">Export WAV</button>
+<button id="exportMid">Export MIDI</button>
+<button class="ghost" id="copy">Copy punch</button>
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
